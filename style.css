@@ -406,6 +406,25 @@ a:hover { text-decoration: underline; }
 
 .dl-meta { color: var(--text-dim); font-size: 14px; margin-bottom: 20px; }
 
+/* 更新日志：下载卡片里的左对齐清单 */
+.dl-changelog {
+  max-width: 480px;
+  margin: 0 auto 22px;
+  padding: 16px 18px;
+  text-align: left;
+  background: var(--card-hover);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.dl-changelog-title {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.dl-changelog .account-points { margin-top: 10px; }
+.dl-changelog .account-points li { font-size: 13px; }
+
 .btn-lg { font-size: 18px; padding: 14px 32px; }
 
 .download-card .small-note { margin-top: 12px; }
